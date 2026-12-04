@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MÉRITO — Partido da Nação e da Missão</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f4ea;--surf:#fffdf7;--ink:#1b1a17;--mut:#6b655a;--line:#e0d8c6;--gold:#b8860b;--red:#8c1c13;--navy:#14284b;--hero:#14284b;--herotx:#f8f4ea;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12110f;--surf:#1b1915;--ink:#f1ece0;--mut:#a39c8c;--line:#35302a;--gold:#d9a526;--red:#e0584b;--navy:#8fb0ec;--hero:#0b1424;--herotx:#f1ece0;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12110f;--surf:#1b1915;--ink:#f1ece0;--mut:#a39c8c;--line:#35302a;--gold:#d9a526;--red:#e0584b;--navy:#8fb0ec;--hero:#0b1424;--herotx:#f1ece0;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hero);z-index:20}
+h1,h2,h3,.brand{font-family:Cinzel,Georgia,"Times New Roman",serif;letter-spacing:.04em}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--hero);color:var(--herotx);border-bottom:1px solid rgba(184,134,11,.5)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px;gap:12px}
+.brand{font-weight:700;font-size:22px;color:var(--gold);text-decoration:none}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:14px;overflow-x:auto}
+nav ul a{text-decoration:none;opacity:.85;white-space:nowrap}
+nav ul a:hover{opacity:1;color:var(--gold)}
+.hero{background:linear-gradient(180deg,var(--hero),#1d3566 140%);color:var(--herotx);text-align:center;padding:84px 0 92px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:50%;top:-120px;width:520px;height:520px;transform:translateX(-50%);background:radial-gradient(circle,rgba(217,165,38,.28),transparent 65%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.tag{display:inline-block;border:1px solid var(--gold);color:var(--gold);border-radius:99px;padding:4px 14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+.hero h1{font-size:clamp(44px,10vw,96px);margin:18px 0 6px;line-height:1;color:#fff}
+.hero h1 span{color:var(--gold)}
+.hero p.lead{max-width:640px;margin:18px auto 30px;font-size:19px;opacity:.92}
+.btn{display:inline-block;padding:13px 26px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--gold);cursor:pointer;font:inherit;font-weight:700}
+.btn.p{background:var(--gold);color:#14284b}
+.btn.s{color:var(--herotx);margin-left:8px}
+.btn:hover{filter:brightness(1.1)}
+section{padding:70px 0}
+h2{font-size:clamp(26px,4vw,38px);margin:0 0 10px;color:var(--navy)}
+.sub{color:var(--mut);max-width:680px;margin:0 0 34px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:22px;border-top:3px solid var(--gold)}
+.card h3{margin:0 0 8px;font-size:18px;color:var(--ink)}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.num{font-family:Cinzel,serif;color:var(--gold);font-size:30px;font-weight:700}
+.quote{background:var(--hero);color:var(--herotx);padding:60px 0;text-align:center}
+.quote blockquote{margin:0 auto;max-width:760px;font-family:Cinzel,Georgia,serif;font-size:clamp(22px,3.4vw,32px);line-height:1.4}
+.quote cite{display:block;margin-top:14px;color:var(--gold);font-style:normal;font-size:14px;letter-spacing:.12em}
+.axes{display:grid;gap:22px 40px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.ax .top{display:flex;justify-content:space-between;font-size:14px;font-weight:700;margin-bottom:6px}
+.ax .top em{font-style:normal;color:var(--red)}
+.track{position:relative;height:8px;border-radius:9px;background:var(--line)}
+.track::before{content:"";position:absolute;left:50%;top:-4px;bottom:-4px;width:1px;background:var(--mut);opacity:.6}
+.fill{position:absolute;top:0;bottom:0;background:var(--gold);border-radius:9px}
+.dot{position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:var(--surf);border:3px solid var(--gold);transform:translate(-50%,-50%)}
+.ends{display:flex;justify-content:space-between;font-size:12px;color:var(--mut);margin-top:8px}
+.ends b{color:var(--ink)}
+.two{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.prog{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.prog li{background:var(--surf);border:1px solid var(--line);border-left:4px solid var(--red);border-radius:6px;padding:14px 16px;font-size:15px}
+.prog li b{display:block;color:var(--navy);margin-bottom:2px}
+.ladder{display:grid;gap:10px;max-width:640px}
+.rung{padding:14px 18px;border-radius:8px;background:var(--surf);border:1px solid var(--line);display:flex;gap:14px;align-items:center}
+.rung:nth-child(1){margin-left:0}.rung:nth-child(2){margin-left:4%}.rung:nth-child(3){margin-left:8%}.rung:nth-child(4){margin-left:12%}
+.rung span{font-family:Cinzel,serif;color:var(--gold);font-weight:700;font-size:22px}
+.join{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:30px;text-align:center}
+.join input{padding:12px 14px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:inherit;min-width:230px;margin:6px}
+#msg{margin-top:14px;color:var(--gold);font-weight:700;min-height:24px}
+footer{background:var(--hero);color:var(--herotx);padding:34px 0;font-size:13px;opacity:.95}
+footer .note{opacity:.75;margin-top:8px}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="#topo">MÉRITO</a>
+<ul><li><a href="#missao">Missão</a></li><li><a href="#pilares">Pilares</a></li><li><a href="#eixos">Os 12 Eixos</a></li><li><a href="#programa">Programa</a></li><li><a href="#ordem">Ordem do Mérito</a></li><li><a href="#filie">Filie-se</a></li></ul></div></nav>
+
+<header class="hero" id="topo"><div class="wrap">
+<span class="tag">Partido da Nação e da Missão</span>
+<h1>MÉ<span>RITO</span></h1>
+<p class="lead">Nacionalismo, fé e meritocracia. Quem constrói a nação merece comandá-la.</p>
+<a class="btn p" href="#filie">Filie-se ao MÉRITO</a><a class="btn s" href="#eixos">Veja nossa ideologia</a>
+</div></header>
+
+<section id="missao"><div class="wrap two">
+<div><h2>Uma missão, não um mandato</h2>
+<p class="sub">Para o MÉRITO, a política não é um balcão de interesses: é um chamado. A Direita Messiânica une nacionalismo político, fé religiosa e a crença de que a nação tem um destino a cumprir, e que governar é servir a essa missão.</p></div>
+<div class="card"><h3>O que defendemos em uma frase</h3><p>Um Estado unitário, forte e seguro, guiado por valores tradicionais e religiosos, onde a posição de cada cidadão é conquistada por esforço, talento e serviço à pátria, e nunca herdada, comprada ou concedida por favor.</p></div>
+</div></section>
+
+<section id="pilares" style="background:var(--surf);border-block:1px solid var(--line)"><div class="wrap">
+<h2>Os quatro pilares</h2><p class="sub">Tudo no partido, das candidaturas aos cargos públicos, segue estes princípios.</p>
+<div class="grid">
+<div class="card"><div class="num">I</div><h3>Mérito</h3><p>Cargos por competência e resultado comprovados. Sem apadrinhamento, sem herança política, sem privilégio de berço.</p></div>
+<div class="card"><div class="num">II</div><h3>Nação</h3><p>A pátria vem primeiro. Soberania, fronteiras firmes, indústria nacional e orgulho de ser quem somos.</p></div>
+<div class="card"><div class="num">III</div><h3>Fé</h3><p>A nação tem uma vocação espiritual. Os valores religiosos orientam a vida pública e a família é o alicerce da sociedade.</p></div>
+<div class="card"><div class="num">IV</div><h3>Ordem</h3><p>Segurança antes de tudo. Forças armadas valorizadas, lei aplicada com rigor e autoridade respeitada.</p></div>
+</div></div></section>
+
+<div class="quote"><div class="wrap"><blockquote>“Não pedimos o poder para nós. Pedimos o dever de servir a quem o conquistou pelo mérito.”</blockquote><cite>— MANIFESTO DO MÉRITO</cite></div></div>
+
+<section id="eixos"><div class="wrap">
+<h2>Os 12 eixos do MÉRITO</h2>
+<p class="sub">Nossa posição em cada eixo político. A barra mostra para qual lado o partido se inclina e com que intensidade.</p>
+<div class="axes" id="axes"></div>
+</div></section>
+
+<section id="programa" style="background:var(--surf);border-block:1px solid var(--line)"><div class="wrap">
+<h2>Programa de governo</h2><p class="sub">As ideias do partido, ligadas aos nossos eixos.</p>
+<div class="two">
+<ul class="prog">
+<li><b>Estado unitário forte</b>Poder centralizado, com padrões nacionais para segurança, educação e infraestrutura.</li>
+<li><b>Economia privada com planejamento</b>Livre iniciativa para quem produz, com metas nacionais de longo prazo e proteção às indústrias estratégicas.</li>
+<li><b>Protecionismo inteligente</b>Tarifas e incentivos para fortalecer o produtor brasileiro e reduzir dependência externa.</li>
+<li><b>Tecnologia e tradição em equilíbrio</b>Inovação a serviço da nação, sem abrir mão da cultura e da natureza.</li>
+</ul>
+<ul class="prog">
+<li><b>Segurança em primeiro lugar</b>Polícia e forças armadas bem pagas, equipadas e respeitadas. Tolerância mínima com o crime.</li>
+<li><b>Imigração com assimilação</b>Quem chega é bem-vindo se adotar a língua, as leis e os valores da nação.</li>
+<li><b>Diplomacia de força</b>Defesa nacional robusta e política externa guiada exclusivamente pelo interesse nacional.</li>
+<li><b>Família e valores tradicionais</b>Apoio à família, à fé e à educação moral das novas gerações.</li>
+</ul>
+</div></div></section>
+
+<section id="ordem"><div class="wrap two">
+<div><h2>A Ordem do Mérito</h2><p class="sub">Dentro do partido não há cargo por indicação. Cada filiado sobe pelo que entrega à nação e à comunidade.</p>
+<p class="sub" style="margin:0">O MÉRITO enxerga a política como uma missão coletiva: quem trabalha pelo bem comum é aliado; quem sabota a nação em nome de interesses próprios é nosso adversário no debate público.</p></div>
+<div class="ladder">
+<div class="rung"><span>IV</span><div><b>Guardião</b><br><small>Conselho Supremo. Mais alta honra por serviço à nação.</small></div></div>
+<div class="rung"><span>III</span><div><b>Mestre</b><br><small>Lidera diretórios e forma novos quadros.</small></div></div>
+<div class="rung"><span>II</span><div><b>Obreiro</b><br><small>Entrega resultados em campanhas e ações sociais.</small></div></div>
+<div class="rung"><span>I</span><div><b>Aspirante</b><br><small>Todo filiado começa aqui. Todos têm a mesma chance.</small></div></div>
+</div></div></section>
+
+<section id="filie" style="background:var(--surf);border-top:1px solid var(--line)"><div class="wrap">
+<div class="join"><h2>Sua missão começa agora</h2><p class="sub" style="margin:0 auto 18px">Junte-se ao MÉRITO e ajude a construir a nação que merecemos.</p>
+<div><input id="nome" type="text" placeholder="Seu nome" aria-label="Seu nome"><input id="mail" type="email" placeholder="Seu e-mail" aria-label="Seu e-mail"></div>
+<button class="btn p" id="go" type="button">Quero ser Aspirante</button><div id="msg"></div></div>
+</div></section>
+
+<footer><div class="wrap"><b class="brand" style="color:var(--gold)">MÉRITO</b> · Nação, Fé e Mérito
+<div class="note">Partido fictício, criado para projeto criativo. Qualquer semelhança com partidos reais é coincidência. As ideias retratadas representam um ponto de vista político específico e não a posição do autor do site.</div></div></footer>
+
+<script>
+var A=[
+["Estrutura","Federal","Unitário","r",72],["Economia","Público","Privado","r",59],
+["Representação","Democracia","Autocracia","r",65],["Controle","Planejamento","Livre mercado","l",59],
+["Poder","Segurança","Liberdade","l",85],["Comércio","Protecionismo","Globalismo","l",60],
+["Imigração","Assimilação","Multicultura","l",64],["Religião","Irreligioso","Religioso","r",83],
+["Diplomacia","Militarista","Pacifista","l",78],["Moral","Progressista","Tradicionalista","r",72],
+["Intervenção","Não intervencionista","Nacionalista","r",90],["Tecnologia","Tecnologia","Biologia","c",0]];
+var box=document.getElementById("axes");
+A.forEach(function(a){
+var l=a[3],p=a[4],half=p/2,pos=l==="r"?50+half:l==="l"?50-half:50;
+var left=l==="r"?50:50-half,w=l==="c"?0:half;
+var side=l==="r"?a[2]:l==="l"?a[1]:"";
+var d=document.createElement("div");d.className="ax";
+d.innerHTML='<div class="top"><span>'+a[0]+'</span><em>'+(l==="c"?"Equilibrado":p+"% "+side)+'</em></div>'+
+'<div class="track"><div class="fill" style="left:'+left+'%;width:'+w+'%"></div><div class="dot" style="left:'+pos+'%"></div></div>'+
+'<div class="ends"><span>'+(l==="l"?"<b>"+a[1]+"</b>":a[1])+'</span><span>'+(l==="r"?"<b>"+a[2]+"</b>":a[2])+'</span></div>';
+box.appendChild(d);});
+document.getElementById("go").onclick=function(){
+var n=document.getElementById("nome").value.trim(),m=document.getElementById("msg");
+m.textContent=n?"Bem-vindo ao MÉRITO, "+n+". Sua missão começa agora.":"Diga seu nome para começar sua missão.";};
+</script>
+</body>
+</html>
